@@ -2,9 +2,9 @@
 
 Aplikasi manajemen inventaris barang sederhana menggunakan **Jetpack Compose**, **Navigation Compose**, dan **SharedPreferences** untuk penyimpanan lokal.
 
-**Tampilan Sebelum di tambahkan dan di isi**   &nbsp; &nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;  &nbsp; &nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;  &nbsp;&nbsp;&nbsp;   &nbsp;&nbsp;&nbsp;    **Tampilan Sesudah menambahkan barang dan di simpan** <br> <br>
+**Tampilan Sebelum di tambahkan dan di isi**   &nbsp; &nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;      **Tampilan Sesudah menambahkan barang dan di simpan** <br> <br>
 <img  height="340" alt="Screenshot_20260726_085646" src="https://github.com/user-attachments/assets/c7876a6e-21ed-47e0-bcdb-2e7539bda7f7" />&nbsp; &nbsp;&nbsp;&nbsp;
-<img  height="340" alt="Screenshot_20260726_085656" src="https://github.com/user-attachments/assets/7b3ca7ec-9167-40fd-b103-41995ebfb92a" />  &nbsp; &nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;  &nbsp; &nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;
+<img  height="340" alt="Screenshot_20260726_085656" src="https://github.com/user-attachments/assets/7b3ca7ec-9167-40fd-b103-41995ebfb92a" />  &nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;     &nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;
 <img height="340" alt="Screenshot_20260726_090923" src="https://github.com/user-attachments/assets/524d45c7-96db-41ff-802e-18f941ad1f48" />&nbsp; &nbsp;&nbsp;&nbsp;
 <img height="340" alt="Screenshot_20260726_090913" src="https://github.com/user-attachments/assets/31eb0448-afe0-4699-bfb9-7ffdcd1473a6" />
 
