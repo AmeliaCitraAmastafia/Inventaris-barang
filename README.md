@@ -1,4 +1,4 @@
-# Inventaris Barang — Jetpack Compose Android App - Inventaris Barang (Tambah, Edit. Hapus)
+# Inventaris Barang — Jetpack Compose Android App - Inventaris Barang (Tambah, Edit, Hapus)
 
 Aplikasi manajemen inventaris barang sederhana menggunakan **Jetpack Compose**, **Navigation Compose**, dan **SharedPreferences** untuk penyimpanan lokal.
 
